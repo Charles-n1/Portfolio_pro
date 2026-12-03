@@ -38,8 +38,8 @@ export interface ContactItem {
 export const profile = {
     name: "CHARLES NGUYEN",
     shortTitle: "Charles Nguyen — Portfolio",
-    heroLine1: "Le code ne suffit pas.",
-    heroLine2: "L'architecture oui.",
+    heroLine1: "L'IA va vite.",
+    heroLine2: "L'humain sait où aller.",
     heroBio:
         "Je suis Charles Nguyen — étudiant en 3e année à Epitech. Je conçois des applications Web rapides et des systèmes d'Intelligence Artificielle pensés pour durer.",
     ctaLabel: "VOIR MES PROJETS",
